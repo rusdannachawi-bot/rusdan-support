@@ -158,5 +158,78 @@
 <p>Rusdan Support มุ่งมั่นให้บริการด้วยความโปร่งใส เคารพความเป็นส่วนตัว และให้ความสำคัญกับความปลอดภัยของทุกคน</p>
 
 </section>
+
+<section id="rusdan-contact">
+  <h2>อยากบอกอะไรกับรุสดาน?</h2>
+  <p>ส่งข้อความถึง Rusdan Support ได้ที่นี่</p>
+
+  <form action="https://formspree.io/f/mdezyeak" method="POST">
+    <label for="nickname">ชื่อเล่น</label>
+    <input
+      id="nickname"
+      type="text"
+      name="ชื่อเล่น"
+      placeholder="กรอกชื่อเล่นของคุณ"
+      maxlength="40"
+      required
+    >
+
+    <label for="message">ข้อความที่ต้องการบอก</label>
+    <textarea
+      id="message"
+      name="ข้อความ"
+      rows="5"
+      maxlength="2000"
+      placeholder="เขียนสิ่งที่คุณอยากบอกที่นี่..."
+      required
+    ></textarea>
+
+    <button type="submit">ส่งข้อความ</button>
+  </form>
+
+  <small>เราให้ความสำคัญกับความเป็นส่วนตัวของคุณ</small>
+</section>
+
+<style>
+#rusdan-contact {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 28px;
+  background: #fff;
+  border: 1px solid #e5e5e5;
+  border-radius: 20px;
+  font-family: Arial, sans-serif;
+  color: #222;
+}
+#rusdan-contact h2 { font-size: 26px; }
+#rusdan-contact p,
+#rusdan-contact small { color: #777; }
+#rusdan-contact label {
+  display: block;
+  margin: 18px 0 8px;
+  font-weight: 600;
+}
+#rusdan-contact input,
+#rusdan-contact textarea {
+  box-sizing: border-box;
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font: inherit;
+}
+#rusdan-contact button {
+  width: 100%;
+  margin: 20px 0 14px;
+  padding: 14px;
+  border: 0;
+  border-radius: 12px;
+  background: #0071e3;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+</style>
+
 </body>
 </html>
