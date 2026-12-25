@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <title>Rusdan Support — บริการช่วยเหลือของรุสดาน</title>
+  <style>
+    :root{--blue:#06c;--ink:#1d1d1f;--muted:#6e6e73;--line:#d2d2d7;--bg:#fff;--soft:#f5f5f7}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Tahoma,sans-serif;line-height:1.7}
+    a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+    .topbar{height:54px;background:rgba(255,255,255,.88);backdrop-filter:blur(16px);border-bottom:1px solid #eee;position:sticky;top:0;z-index:10}
+    .nav{max-width:1040px;height:100%;margin:auto;padding:0 22px;display:flex;align-items:center;justify-content:space-between}
+    .brand{font-weight:650;letter-spacing:-.3px;color:var(--ink);display:flex;gap:10px;align-items:center}
+    .brand-mark{width:25px;height:25px;border-radius:8px;background:var(--blue);color:white;display:grid;place-items:center;font-size:15px;font-weight:700}
+    .navlinks{display:flex;gap:25px;font-size:13px}.navlinks a{color:var(--ink)}
+    .menu{display:none;border:0;background:none;font-size:24px;color:var(--ink)}
+    main{max-width:900px;margin:auto;padding:62px 24px 90px}
+    .eyebrow{font-size:13px;color:var(--blue);font-weight:650;letter-spacing:.04em}
+    h1{font-size:clamp(34px,6vw,54px);line-height:1.13;letter-spacing:-1.7px;margin:12px 0 16px}
+    h2{font-size:28px;letter-spacing:-.6px;line-height:1.25;margin:0 0 14px}
+    h3{font-size:19px;margin:0 0 6px;letter-spacing:-.2px}
+    p{margin:0 0 14px}
+    .lead{font-size:19px;color:var(--muted);max-width:720px}
+    .hero{padding:10px 0 48px}
+    .tiles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+    .tile{border:1px solid var(--line);border-radius:18px;padding:23px;background:white;display:flex;gap:16px;align-items:center;min-height:112px;transition:transform .18s,border-color .18s}
+    .tile:hover{transform:translateY(-2px);border-color:#9b9ba1;text-decoration:none}
+    .tile-icon{width:43px;height:43px;border-radius:13px;background:#eef6ff;color:var(--blue);display:grid;place-items:center;font-size:22px;flex:none}
+    .tile strong{display:block;color:var(--ink);font-size:17px}.tile small{color:var(--muted);font-size:13px}
+    .panel{border-top:1px solid var(--line);padding:48px 0 0;margin-top:45px}
+    .intro{color:var(--muted);font-size:16px;max-width:790px}
+    .policy-list{margin-top:28px}
+    .policy-item{padding:21px 0;border-bottom:1px solid #e8e8ed}
+    .policy-item p{margin:0;color:#424245}
+    .promise{background:var(--soft);border-radius:18px;padding:25px;margin-top:30px}
+    .promise-title{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;margin-bottom:9px}
+    .promise-title span{font-size:23px;color:var(--blue)}
+    .back{display:inline-block;margin:0 0 22px;font-size:14px}
+    main > section{display:none}
+    main > #home{display:block}
+    main:has(> section:target) > #home{display:none}
+    main > section:target{display:block}
+    footer{background:var(--soft);padding:28px 22px;color:var(--muted);font-size:12px}
+    .foot-inner{max-width:900px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .notice{font-size:12px;color:var(--muted);margin-top:20px}
+    @media(max-width:620px){main{padding:42px 20px 65px}.tiles{grid-template-columns:1fr}.nav{padding:0 14px}.navlinks{display:flex;gap:10px;font-size:11px}.menu{display:none}.lead{font-size:17px}.panel{padding-top:35px;margin-top:35px}.tile{min-height:94px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav" aria-label="เมนูหลัก">
+      <a class="brand" href="#home"><span class="brand-mark">R</span>Rusdan Support</a>
+      <div class="navlinks">
+        <a href="#home">หน้าหลัก</a>
+        <a href="#privacy">ความเป็นส่วนตัว</a>
+        <a href="#terms">ข้อกำหนดและเงื่อนไข</a>
+      </div>
+      <button class="menu" aria-label="กลับหน้าหลัก">☰</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home">
+      <div class="hero">
+        <div class="eyebrow">RUSDAN SUPPORT</div>
+        <h1>บริการช่วยเหลือ<br>ของรุสดาน</h1>
+        <p class="lead">ศูนย์รวมข้อมูล ข้อกำหนด และแนวทางการดูแลความเป็นส่วนตัวสำหรับผู้ใช้บริการ</p>
+      </div>
+      <h2>คุณต้องการความช่วยเหลือเรื่องใด?</h2>
+      <div class="tiles">
+        <a class="tile" href="#privacy">
+          <span class="tile-icon">🔒</span><span><strong>นโยบายความเป็นส่วนตัว</strong><small>การเก็บรักษาความลับและข้อมูลส่วนบุคคล</small></span>
+        </a>
+        <a class="tile" href="#terms">
+          <span class="tile-icon">📄</span><span><strong>ข้อกำหนดและเงื่อนไข</strong><small>แนวทางและเงื่อนไขการใช้บริการ</small></span>
+        </a>
+      </div>
+      <p class="notice">เลือกหัวข้อเพื่ออ่านรายละเอียดเพิ่มเติม</p>
+    </section>
+
+    <section id="privacy">
+      <a class="back" href="#home">‹ กลับหน้าหลัก</a>
+      <div class="eyebrow">RUSDAN SUPPORT / PRIVACY</div>
+      <h1>นโยบายความเป็นส่วนตัว</h1>
+      <p class="lead">เลือกหัวข้อที่ต้องการอ่านรายละเอียด</p>
+      <div class="tiles">
+        <a class="tile" href="#confidentiality">
+          <span class="tile-icon">🔐</span>
+          <span><strong>01. การเก็บรักษาความลับและข้อมูลส่วนบุคคล</strong><small>Privacy &amp; Confidentiality</small></span>
+        </a>
+      </div>
+    </section>
+
+    <section id="confidentiality">
+      <a class="back" href="#privacy">‹ กลับไปนโยบายความเป็นส่วนตัว</a>
+      <div class="eyebrow">PRIVACY POLICY / TOPIC 01</div>
+      <h1>การเก็บรักษาความลับและข้อมูลส่วนบุคคล</h1>
+      <p class="intro">เราให้ความสำคัญกับความเป็นส่วนตัวและความปลอดภัยของผู้ใช้บริการ ข้อมูลทุกอย่างที่ได้รับจะได้รับการดูแลอย่างเหมาะสมและไม่เปิดเผยแก่บุคคลอื่นโดยไม่ได้รับอนุญาต เว้นแต่เป็นกรณีที่กฎหมายกำหนด</p>
+      <div class="policy-list">
+        <article class="policy-item"><h3>1. การรักษาความลับของข้อมูล</h3><p>ข้อมูลส่วนบุคคล ข้อความสนทนา และรายละเอียดการใช้บริการ จะถูกเก็บรักษาเป็นความลับ</p></article>
+        <article class="policy-item"><h3>2. การจำกัดสิทธิ์การเข้าถึง</h3><p>อนุญาตให้เฉพาะผู้ที่ได้รับมอบหมายเข้าถึงข้อมูลที่จำเป็นต่อการให้บริการเท่านั้น</p></article>
+        <article class="policy-item"><h3>3. การป้องกันข้อมูล</h3><p>ใช้มาตรการรักษาความปลอดภัยที่เหมาะสม เพื่อป้องกันการเข้าถึง การแก้ไข การเผยแพร่ หรือการนำข้อมูลไปใช้โดยไม่ได้รับอนุญาต</p></article>
+        <article class="policy-item"><h3>4. การไม่เปิดเผยข้อมูล</h3><p>เราจะไม่จำหน่าย แลกเปลี่ยน หรือเผยแพร่ข้อมูลส่วนบุคคลของผู้ใช้บริการเพื่อประโยชน์ทางการค้า</p></article>
+        <article class="policy-item"><h3>5. การเก็บรักษาและลบข้อมูล</h3><p>ข้อมูลจะถูกเก็บไว้เท่าที่จำเป็นต่อวัตถุประสงค์ในการให้บริการ และจะลบหรือทำลายอย่างเหมาะสมเมื่อหมดความจำเป็น เว้นแต่มีเหตุทางกฎหมายให้ต้องเก็บรักษาต่อ</p></article>
+        <article class="policy-item"><h3>6. สิทธิความเป็นส่วนตัว</h3><p>ผู้ใช้บริการสามารถสอบถาม ขอแก้ไข หรือขอลบข้อมูลส่วนบุคคลได้ตามเงื่อนไขที่กำหนด</p></article>
+        <article class="policy-item"><h3>7. การแจ้งเหตุด้านความปลอดภัย</h3><p>หากพบเหตุการณ์ที่อาจส่งผลกระทบต่อข้อมูลส่วนบุคคล เราจะดำเนินการตรวจสอบและแจ้งผู้เกี่ยวข้องตามความเหมาะสม</p></article>
+      </div>
+      <div class="promise">
+        <div class="promise-title"><span>🛡</span>คำมั่นสัญญาของรุสดาน</div>
+        <p>ความเป็นส่วนตัวของคุณคือสิ่งสำคัญ เรามุ่งมั่นดูแลข้อมูลของคุณด้วยความระมัดระวัง โปร่งใส และรับผิดชอบ</p>
+      </div>
+      <p class="notice">หมายเหตุ: นโยบายนี้ควรปรับให้ตรงกับวิธีเก็บ ใช้ เปิดเผย และลบข้อมูลที่เว็บไซต์ดำเนินการจริงก่อนเผยแพร่</p>
+    </section>
+
+    <section id="terms">
+      <a class="back" href="#home">‹ กลับหน้าหลัก</a>
+      <div class="eyebrow">RUSDAN SUPPORT / LEGAL</div>
+      <h1>ข้อกำหนดและเงื่อนไข</h1>
+      <p class="lead">โปรดอ่านข้อกำหนดก่อนใช้บริการ Rusdan Support</p>
+      <div class="policy-list">
+        <article class="policy-item"><h3>1. การยอมรับข้อกำหนด</h3><p>การเข้าใช้งานเว็บไซต์นี้ถือว่าผู้ใช้ได้อ่านและทำความเข้าใจข้อกำหนดที่แสดงบนเว็บไซต์แล้ว</p></article>
+        <article class="policy-item"><h3>2. การใช้บริการอย่างเหมาะสม</h3><p>ผู้ใช้ควรให้ข้อมูลที่ถูกต้อง ไม่ส่งเนื้อหาที่ผิดกฎหมาย และไม่ใช้เว็บไซต์ในทางที่ก่อให้เกิดความเสียหายแก่ผู้อื่น</p></article>
+        <article class="policy-item"><h3>3. การปรับปรุงข้อกำหนด</h3><p>เนื้อหาและข้อกำหนดอาจได้รับการปรับปรุงให้เหมาะสม โดยจะแสดงฉบับปัจจุบันไว้บนเว็บไซต์</p></article>
+      </div>
+      <p class="notice">ข้อความนี้เป็นร่างเบื้องต้น ควรตรวจทานให้ตรงกับบริการจริงก่อนนำไปใช้</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="foot-inner">
+      <span>© 2026 Rusdan Support. All rights reserved.</span>
+      <span><a href="#privacy">นโยบายความเป็นส่วนตัว</a>　·　<a href="#terms">ข้อกำหนดและเงื่อนไข</a></span>
+    </div>
+  </footer>
+
+</body>
+</html>
